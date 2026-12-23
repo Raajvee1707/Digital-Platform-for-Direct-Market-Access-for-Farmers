@@ -140,3 +140,8 @@ Samiksha
 ---
 
 *Digital Platform for Direct Market Access for Farmers — connecting farmers and buyers through technology.*
+
+### Database Development – DDL
+- Contributor: S. Naga Sri Lasya
+- Designed and created database tables using SQL DDL.
+- Implemented primary keys, foreign keys and constraints as applicable.
